@@ -1,0 +1,193 @@
+{% extends 'games/base.html' %}
+{% load static %}
+
+{% block title %}Еспорт - Gaming Club{% endblock %}
+
+{% block content %}
+  <div class="main-content">
+    <section class="info-hero">
+      <div class="info-hero__inner">
+        <h1>
+          <span class="info-card__icon">
+            <svg class="icon" aria-hidden="true">
+              <use href="{% static 'games/icons.svg' %}#trophy"></use>
+            </svg>
+          </span>
+          Еспорт події
+        </h1>
+        <p>Слідкуй за турнірами, змаганнями та рейтингами гравців у світі кіберспорту. Тут зібрано все — від локальних кваліфікацій до світових арен, де сяють українські склади.</p>
+      </div>
+    </section>
+
+    <section class="info-grid-section">
+      <div class="info-grid info-grid--wide">
+        <article class="info-card">
+          <h3>
+            <span class="info-card__icon">
+              <svg class="icon" aria-hidden="true">
+                <use href="{% static 'games/icons.svg' %}#crosshair"></use>
+              </svg>
+            </span>
+            CS2 Autumn Cup
+          </h3>
+          <p class="info-card__text">Призовий фонд $5 000, 32 команди — онлайн турнір. Щоденні трансляції та розбір найгарячіших матчів від аналітиків клубу.</p>
+        </article>
+        <article class="info-card">
+          <h3>
+            <span class="info-card__icon">
+              <svg class="icon" aria-hidden="true">
+                <use href="{% static 'games/icons.svg' %}#swords"></use>
+              </svg>
+            </span>
+            Dota 2 Winter Clash
+          </h3>
+          <p class="info-card__text">Фінал сезону із призовим $10 000 і рейтингом команд СНД. На сайті — розклад, результати і борд статистики за кожну карту.</p>
+        </article>
+        <article class="info-card">
+          <h3>
+            <span class="info-card__icon">
+              <svg class="icon" aria-hidden="true">
+                <use href="{% static 'games/icons.svg' %}#gamepad-2"></use>
+              </svg>
+            </span>
+            Valorant Masters
+          </h3>
+          <p class="info-card__text">Європейський відбір, 16 команд, прямі трансляції та коментарі. Окремий канал у Discord для live-обговорення та прогнозів.</p>
+        </article>
+        <article class="info-card">
+          <h3>
+            <span class="info-card__icon">
+              <svg class="icon" aria-hidden="true">
+                <use href="{% static 'games/icons.svg' %}#medal"></use>
+              </svg>
+            </span>
+            Рейтинг гравців
+          </h3>
+          <p class="info-card__text">Перевір свій прогрес серед українських кіберспортсменів. Сезонні рейтинги, історія виступів і персональні рекорди.</p>
+        </article>
+        <article class="info-card">
+          <h3>
+            <span class="info-card__icon">
+              <svg class="icon" aria-hidden="true">
+                <use href="{% static 'games/icons.svg' %}#calendar-days"></use>
+              </svg>
+            </span>
+            Календар подій
+          </h3>
+          <p class="info-card__text">Щотижневий дайджест LAN та онлайн турнірів із посиланнями на реєстрацію. Доступний у вигляді календаря Google та iCal.</p>
+          <a href="#" class="info-card__cta">
+            <span class="inline-icon">
+              <svg class="icon" aria-hidden="true">
+                <use href="{% static 'games/icons.svg' %}#calendar-plus"></use>
+              </svg>
+            </span>
+            Додати до календаря
+          </a>
+        </article>
+        <article class="info-card">
+          <h3>
+            <span class="info-card__icon">
+              <svg class="icon" aria-hidden="true">
+                <use href="{% static 'games/icons.svg' %}#shield-check"></use>
+              </svg>
+            </span>
+            Партнерські ліги
+          </h3>
+          <p class="info-card__text">UPEA, WePlay, Maincast — кваліфікації, трансляції та підтримка молодих команд. Ми публікуємо дедлайни, регламенти та інвайти.</p>
+        </article>
+        <article class="info-card">
+          <h3>
+            <span class="info-card__icon">
+              <svg class="icon" aria-hidden="true">
+                <use href="{% static 'games/icons.svg' %}#graduation-cap"></use>
+              </svg>
+            </span>
+            Академії
+          </h3>
+          <p class="info-card__text">Навчальні програми NaVi, B8, Monte: буткемпи, аналітика демо та менторинг. Розклад наборів і вимоги до трай-аутів.</p>
+        </article>
+        <article class="info-card">
+          <h3>
+            <span class="info-card__icon">
+              <svg class="icon" aria-hidden="true">
+                <use href="{% static 'games/icons.svg' %}#bar-chart-3"></use>
+              </svg>
+            </span>
+            Аналітика матчів
+          </h3>
+          <p class="info-card__text">Heatmap-и, економіка раундів, розбір пістолеток та ретейків від провідних аналітиків. Порівнюємо патчі та мету у провідних дисциплінах.</p>
+        </article>
+
+        <article class="info-card info-card--accent info-card--wide">
+          <h3>
+            <span class="info-card__icon">
+              <svg class="icon" aria-hidden="true">
+                <use href="{% static 'games/icons.svg' %}#newspaper"></use>
+              </svg>
+            </span>
+            Новини сцени
+          </h3>
+          <ul class="info-list">
+            <li>
+              <span class="inline-icon">
+                <svg class="icon" aria-hidden="true">
+                  <use href="{% static 'games/icons.svg' %}#zap"></use>
+                </svg>
+              </span>
+              NaVi Academy представила новий склад на сезон 2025 — дебют вже на Kyiv Major.
+            </li>
+            <li>
+              <span class="inline-icon">
+                <svg class="icon" aria-hidden="true">
+                  <use href="{% static 'games/icons.svg' %}#zap"></use>
+                </svg>
+              </span>
+              BLAST запускає жіночу лігу Valorant з призовим фондом $50 000.
+            </li>
+            <li>
+              <span class="inline-icon">
+                <svg class="icon" aria-hidden="true">
+                  <use href="{% static 'games/icons.svg' %}#zap"></use>
+                </svg>
+              </span>
+              Оновлений регламент ESL Challenger описує кваліфікації на рік вперед.
+            </li>
+          </ul>
+        </article>
+        <article class="info-card">
+          <h3>
+            <span class="info-card__icon">
+              <svg class="icon" aria-hidden="true">
+                <use href="{% static 'games/icons.svg' %}#book-open-check"></use>
+              </svg>
+            </span>
+            Гайди та тактики
+          </h3>
+          <p class="info-card__text">Аналітика карт, пулів банів та мета-будови для CS2, Dota 2 та Valorant. Розбираємо нові патчі й адаптуємо стратегії під мікс чи склад.</p>
+        </article>
+        <article class="info-card">
+          <h3>
+            <span class="info-card__icon">
+              <svg class="icon" aria-hidden="true">
+                <use href="{% static 'games/icons.svg' %}#users-2"></use>
+              </svg>
+            </span>
+            Ком'юніті
+          </h3>
+          <p class="info-card__text">Discord-канали, пошук команди, регулярні скрими і тренування з коучами. Підтримка для новачків і шорткасти для спонсорів.</p>
+        </article>
+        <article class="info-card">
+          <h3>
+            <span class="info-card__icon">
+              <svg class="icon" aria-hidden="true">
+                <use href="{% static 'games/icons.svg' %}#video"></use>
+              </svg>
+            </span>
+            Стрими та контент
+          </h3>
+          <p class="info-card__text">Підбірка українських кастерів, YouTube-огляди патчів та розбір турнірних днів. Готуємо хайлайти і відео з коментарями у день матчу.</p>
+        </article>
+      </div>
+    </section>
+  </div>
+{% endblock %}

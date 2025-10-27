@@ -1,0 +1,135 @@
+{% extends 'games/base.html' %}
+{% load static %}
+
+{% block title %}Спільнота - Gaming Club{% endblock %}
+
+{% block content %}
+  <div class="main-content">
+    <section class="info-hero">
+      <div class="info-hero__inner">
+        <h1>
+          <span class="info-card__icon">
+            <svg class="icon" aria-hidden="true">
+              <use href="{% static 'games/icons.svg' %}#users"></use>
+            </svg>
+          </span>
+          Спільнота Gaming Club
+        </h1>
+        <p>Приєднуйся до Discord, читай блог та знаходь однодумців для коопу, рейтингу чи просто лампових розмов. Ділимося апдейтами, шукаємо сквад, готуємося до турнірів і разом прокачуємо український геймінг.</p>
+      </div>
+    </section>
+
+    <section class="info-grid-section">
+      <div class="info-grid info-grid--wide">
+        <article class="info-card">
+          <h3>
+            <span class="info-card__icon">
+              <svg class="icon" aria-hidden="true">
+                <use href="{% static 'games/icons.svg' %}#message-circle"></use>
+              </svg>
+            </span>
+            Discord сервер
+          </h3>
+          <p class="info-card__text">Рейди у Destiny, пати в CS2, вечірки у Valheim та регулярні обговорення новин. Кожен канал модерований, а в саппорті завжди знайдеться людина, що допоможе.</p>
+          <a href="https://discord.gg/" class="info-card__cta" target="_blank" rel="noopener">
+            <span class="inline-icon">
+              <svg class="icon" aria-hidden="true">
+                <use href="{% static 'games/icons.svg' %}#external-link"></use>
+              </svg>
+            </span>
+            Приєднатись
+          </a>
+        </article>
+        <article class="info-card">
+          <h3>
+            <span class="info-card__icon">
+              <svg class="icon" aria-hidden="true">
+                <use href="{% static 'games/icons.svg' %}#bookmark"></use>
+              </svg>
+            </span>
+            Форум
+          </h3>
+          <p class="info-card__text">Гайди, розбір патчів, купівля/продаж заліза та клубні івенти. Публікуємо щоденні треди з порадами, збираємо фідбек на апдейти.</p>
+        </article>
+        <article class="info-card">
+          <h3>
+            <span class="info-card__icon">
+              <svg class="icon" aria-hidden="true">
+                <use href="{% static 'games/icons.svg' %}#podcast"></use>
+              </svg>
+            </span>
+            Подкаст
+          </h3>
+          <p class="info-card__text">Щотижневі випуски із запрошеними стримерами та аналітиками. Обговорюємо мету, релізи, провали і життєві історії з LAN-ів.</p>
+          <a href="#" class="info-card__cta">
+            <span class="inline-icon">
+              <svg class="icon" aria-hidden="true">
+                <use href="{% static 'games/icons.svg' %}#play"></use>
+              </svg>
+            </span>
+            Слухати останній випуск
+          </a>
+        </article>
+        <article class="info-card">
+          <h3>
+            <span class="info-card__icon">
+              <svg class="icon" aria-hidden="true">
+                <use href="{% static 'games/icons.svg' %}#gift"></use>
+              </svg>
+            </span>
+            Турніри та розіграші
+          </h3>
+          <p class="info-card__text">Внутрішні ліги з призами, ключі від нових ігор і мерч від партнерів. Розклад публікуємо щомісяця, реєстрація безкоштовна.</p>
+        </article>
+        <article class="info-card">
+          <h3>
+            <span class="info-card__icon">
+              <svg class="icon" aria-hidden="true">
+                <use href="{% static 'games/icons.svg' %}#map-pin"></use>
+              </svg>
+            </span>
+            LAN-зустрічі
+          </h3>
+          <p class="info-card__text">Офлайн-вечірки у Львові та Києві: ретро-геймінг, настолки й живе спілкування. Транслюємо для іногородніх, щоб ніхто не пропустив атмосферу.</p>
+        </article>
+
+        <article class="info-card info-card--accent info-card--wide">
+          <h3>
+            <span class="info-card__icon">
+              <svg class="icon" aria-hidden="true">
+                <use href="{% static 'games/icons.svg' %}#compass"></use>
+              </svg>
+            </span>
+            Як з нами стартанути
+          </h3>
+          <ul class="info-list">
+            <li>
+              <span class="inline-icon">
+                <svg class="icon" aria-hidden="true">
+                  <use href="{% static 'games/icons.svg' %}#log-in"></use>
+                </svg>
+              </span>
+              Залети у Discord, підтвердь акаунт і обери ролі за дисциплінами, що цікавлять.
+            </li>
+            <li>
+              <span class="inline-icon">
+                <svg class="icon" aria-hidden="true">
+                  <use href="{% static 'games/icons.svg' %}#bell-ring"></use>
+                </svg>
+              </span>
+              Додай календар івентів у свій Google або iCal, щоб не проґавити турніри та LAN-зустрічі.
+            </li>
+            <li>
+              <span class="inline-icon">
+                <svg class="icon" aria-hidden="true">
+                  <use href="{% static 'games/icons.svg' %}#heart"></use>
+                </svg>
+              </span>
+              Напиши кілька слів про себе в каналі знайомств — тебе швидше покличуть у сквад чи фан-клуб.
+            </li>
+          </ul>
+        </article>
+      </div>
+    </section>
+  </div>
+{% endblock %}
